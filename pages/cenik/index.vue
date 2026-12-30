@@ -26,7 +26,7 @@
             </tr>
           </table>
           <div class="price-validity-wrapper flex justify-end mt-2">
-            <small>Platnost ceníku od 1.7.2025</small>
+            <small>Platnost ceníku od 1.1.2027</small>
           </div>
         </div>
       </div>
